@@ -1,5 +1,3 @@
-Welcome to the E-Commerce-app wiki!
-
 ##USER STORY --  Home Page<br>
         **Assumption: Unregistered User**
 1. sign in and sign up buttons are placed at top right corner
@@ -17,3 +15,4 @@ Welcome to the E-Commerce-app wiki!
 5. after clicking the sell button the page navigate to form page
 6. enter the Title of the instrument, Price, model, Description, Brand, color, condition of the instrument, adding the image of instrument
 7. After entering the details of product click the create instrument to upload the product in the website
+8. After upload I can delete or edit my uploaded product
